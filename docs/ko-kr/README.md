@@ -18,7 +18,7 @@ lastUpdated: 2026-09-28
 
 ### [GitHub Copilot CLI 첫 단계][first-steps-cli]
 
-터미널에서 같은 Space Quiz를 만들고, diff를 검토하고, worktree에서 병렬 세션을 실행하고, 편집 전에 계획하며, 셸을 벗어나지 않고 끌어오기 요청을 만들고 병합하고 위임합니다.
+터미널에서 같은 Space Quiz를 만들고, diff를 검토하고, worktree에서 병렬 세션을 실행하고, 편집 전에 계획하며, 셸을 벗어나지 않고 풀 리퀘스트를 생성하고 병합하고 위임합니다.
 
 ### [Visual Studio Code 첫 단계][first-steps-vscode]
 
@@ -33,7 +33,7 @@ Tailspin Toys 애플리케이션과 백로그를 사용해 현실적인 소프�
 GitHub Copilot CLI, GitHub Copilot 앱, GitHub Copilot 클라우드 에이전트 또는 Visual Studio Code 중에서 선택합니다.
 
 > [!CAUTION]
-> GitHub Copilot은 결정론적이 아니라 확률론적으로 작동하므로 정확한 코드와 변경되는 파일이 예제와 다를 수 있습니다. 약간의 차이는 예상된 결과입니다.
+> GitHub Copilot은 결정론적이 아니라 확률론적으로 작동하므로 정확한 코드와 변경되는 파일이 예제와 다를 수 있습니다. 차이는 예상됩니다.
 >
 > 강사가 진행하는 워크숍에서 무언가 제대로 작동하지 않는다면 멘토에게 문의하십시오.
 
